@@ -3,4 +3,3 @@ module.exports = {
   testMatch: ["**/test/**/*.test.js"],
   testTimeout: 600000
 };
-
